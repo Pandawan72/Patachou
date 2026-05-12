@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: #ffffff;
+}
+
+/* Logo */
+
+.logo {
+    width: 85px;
+}
+
+.logo img {
+    width: 100%;
+    object-fit: contain;
+}
+
+/* Navigation */
+
+nav {
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+nav a {
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #AB864C;
+}
+
+/* HERO */
+
+#hero {
+    width: 100%;
+}
+
+.hero-image {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+/* Bloc texte Hero */
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    padding: 18px 18px;
+    background-color: rgba(255, 255, 255, 0.88);
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-family: "Kaisei Decol", serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* TABLETTE */
+
+@media screen and (min-width: 768px) {
+
+    /* Header */
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    nav {
+        width: auto;
+    }
+
+    nav ul {
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    /* Hero */
+
+    .hero-image img {
+        height: 420px;
+    }
+
+    .hero-content {
+        width: 500px;
+        padding: 32px 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+}
+
+/* DESKTOP */
+
+@media screen and (min-width: 1200px) {
+
+    /* Header */
+
+    header {
+        padding: 18px 80px;
+    }
+
+    .logo {
+        width: 110px;
+    }
+
+    nav ul {
+        gap: 45px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    /* Hero */
+
+    .hero-image img {
+        height: 520px;
+    }
+
+    .hero-content {
+        width: 600px;
+        padding: 40px 60px;
+    }
+
+    .hero-content h1 {
+        font-size: 60px;
+    }
+}
