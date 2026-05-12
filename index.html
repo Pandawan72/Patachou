@@ -1,47 +1,57 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <title>Patachou - Pâtisseries Haute Couture</title>
 </head>
 <body>
-    <header>
-    <div class="logo">
-        <a href="#">
-            <img src="img/logo.svg" alt="Logo Patachou">
-        </a>
-    </div>
-    <nav>
-        <ul>
-            <li>
-                <a href="#hero">Accueil</a>
-            </li>
-            <li>
-                <a href="#savoir-faire">Notre savoir-faire</a>
-            </li>
-            <li>
-                <a href="#patisseries">Nos pâtisseries</a>
-            </li>
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-        </ul>
-    </nav>
-</header>
-<main>
-        <section id="hero">
-            <div class="hero-image">
-                <img src="img/haute-couture-2.jpg"
-                     alt="Pâtisseries haute couture">
-                <div class="hero-content">
-                    <h1>
+    <header class="header">
+        <div class="header__logo">
+            <a href="#" class="header__logo-link">
+                <img src="img/logo.svg" alt="Logo Patachou" class="header__logo-image">
+            </a>
+        </div>
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li class="header__item">
+                    <a href="#hero" class="header__link">
+                        Accueil
+                    </a>
+                </li>
+                <li class="header__item">
+                    <a href="#savoir-faire" class="header__link">
+                        Notre savoir-faire
+                    </a>
+                </li>
+                <li class="header__item">
+                    <a href="#patisseries" class="header__link">
+                        Nos pâtisseries
+                    </a>
+                </li>
+                <li class="header__item">
+                    <a href="#contact" class="header__link">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero__image-wrapper">
+                <img src="img/haute-couture-2.jpg" alt="Pâtisseries haute couture" class="hero__image">
+                <div class="hero__content">
+                    <h1 class="hero__title">
                         Pâtisseries
                         <br>
                         Haute Couture
@@ -49,5 +59,104 @@
                 </div>
             </div>
         </section>
+        <section id="savoir-faire" class="expertise">
+            <div class="expertise__container">
+                <blockquote class="expertise__quote">
+                    “De toutes les passions, la seule vraiment respectable me parait être la gourmandise.”
+                </blockquote>
+                <p class="expertise__author">
+                    Guy de Maupassant
+                </p>
+                <div class="expertise__intro">
+                    <p class="expertise__text">
+                        Nos délicieux gâteaux sont confectionnés avec soin de manière artisanale,
+                        en utilisant des ingrédients bruts issus de l’agriculture biologique,
+                        tout en respectant rigoureusement les saisons.
+                        Sans conservateurs, sans colorants ni d’arômes artificiels,
+                        nos créations mettent en avant la pureté des saveurs.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="patisseries" class="pastries">
+
+    <h2 class="pastries__title">
+        Nos pâtisseries Signature
+    </h2>
+
+    <div class="pastries__cards">
+
+        <article class="pastry-card">
+
+            <img src="img/irresistible.jpg"
+                 alt="Pâtisserie L’irrésistible"
+                 class="pastry-card__image">
+
+            <h3 class="pastry-card__title">
+                L’irrésistible
+            </h3>
+
+            <p class="pastry-card__text">
+                Le chou doré, légèrement croustillant,
+                est garni d'une crème onctueuse à la pistache,
+                dévoilant des saveurs subtiles et raffinées.
+                Saupoudrée de pistaches concassées,
+                la pâtisserie est sublimée par un équilibre parfait
+                entre douceur fondante et touche croquante.
+            </p>
+
+        </article>
+
+        <article class="pastry-card">
+
+            <img src="img/delicat.jpg"
+                 alt="Pâtisserie Le délicat"
+                 class="pastry-card__image">
+
+            <h3 class="pastry-card__title">
+                Le délicat
+            </h3>
+
+            <p class="pastry-card__text">
+                La pâte feuilletée légère et dorée est imprégnée
+                d'une délicate crème parfumée à la rose,
+                laissant s’épanouir des arômes floraux subtils et envoûtants.
+                Saupoudrée de pétales de rose,
+                la pâtisserie est magnifiée par un équilibre
+                entre douceur fondante et fraîcheur florale.
+            </p>
+
+        </article>
+
+        <article class="pastry-card">
+
+            <img src="img/impetueux.jpg"
+                 alt="Pâtisserie L’impétueux"
+                 class="pastry-card__image">
+
+            <h3 class="pastry-card__title">
+                L’impétueux
+            </h3>
+
+            <p class="pastry-card__text">
+                La pâte moelleuse est enrobée d'une ganache intense
+                au chocolat noir, révélant des notes profondes
+                et corsées à chaque bouchée.
+                Sublimé par une fine couche de cacao amer,
+                le dessert est magnifié par un contraste parfait
+                entre l'onctuosité du chocolat et une légère amertume.
+            </p>
+
+        </article>
+
+    </div>
+                <div class="pastries__button-wrapper">
+                    <a href="#" class="pastries__button">
+                        Découvrir toutes nos délicieuses pâtisseries
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
