@@ -28,7 +28,6 @@ ul {
     list-style: none;
 }
 
-
 /* CONTAINER */
 
 .container {
@@ -36,7 +35,6 @@ ul {
     max-width: 1200px;
     margin: 0 auto;
 }
-
 
 /* HEADER - MOBILE FIRST */
 
@@ -108,7 +106,6 @@ ul {
     line-height: 1.1;
 }
 
-
 /* SAVOIR-FAIRE - MOBILE FIRST */
 
 .expertise {
@@ -146,7 +143,6 @@ ul {
     font-size: 14px;
     line-height: 1.9;
 }
-
 
 /* PÂTISSERIES - MOBILE FIRST */
 
@@ -221,6 +217,239 @@ ul {
     color: #B89253;
 }
 
+/* HISTOIRE - MOBILE FIRST */
+
+.history {
+    padding: 70px 20px;
+    background-color: #ffffff;
+}
+
+.history__container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.history__image-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.history__image {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.history__quote-icon {
+    display: inline-block;
+    margin-bottom: 14px;
+    font-size: 32px;
+}
+
+.history__title {
+    margin-bottom: 25px;
+    font-family: "Kaisei Decol", serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.history__text {
+    margin-bottom: 30px;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.history__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+    background-color: #B89253;
+    color: #ffffff;
+    font-size: 12px;
+    transition: 0.3s ease;
+}
+
+.history__button:hover {
+    opacity: 0.8;
+}
+
+/* CONTACT - MOBILE FIRST */
+
+.contact {
+    padding: 70px 20px;
+}
+
+.contact__container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 60px;
+    border-top: 1px solid #9d9d9d;
+}
+
+.contact__title {
+    margin-bottom: 30px;
+    font-family: "Kaisei Decol", serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.contact__text {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact__row {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact__field {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.contact__label {
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.contact__label--hidden {
+    visibility: hidden;
+}
+
+.contact__input,
+.contact__textarea {
+    padding: 12px;
+    border: 1px solid #8b8b8b;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact__textarea {
+    min-height: 140px;
+    resize: none;
+}
+
+.contact__checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact__checkbox-label {
+    font-size: 12px;
+}
+
+.contact__button {
+    padding: 14px;
+    border: none;
+    background-color: #B89253;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact__button:hover {
+    opacity: 0.8;
+}
+
+/* LOCALISATION - MOBILE FIRST */
+
+.location {
+    background-color: #B89253;
+}
+
+.location__content {
+    padding: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.location__title {
+    margin-bottom: 20px;
+    font-family: "Kaisei Decol", serif;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.location__address {
+    line-height: 1.8;
+}
+
+.location__map iframe {
+    width: 100%;
+    height: 260px;
+    border: 0;
+}
+
+/* FOOTER - MOBILE FIRST */
+
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.footer__container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 50px 20px;
+}
+
+.footer__logo img {
+    width: 110px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer__column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.footer__socials {
+    display: flex;
+    gap: 12px;
+    font-size: 18px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer__bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border-top: 1px solid #4b4b4b;
+    text-align: center;
+    font-size: 12px;
+}
 
 /* TABLETTE */
 
@@ -292,8 +521,58 @@ ul {
         width: auto;
         padding: 12px 28px;
     }
-}
 
+    .history {
+        padding: 90px 40px;
+    }
+
+    .history__container {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .history__image {
+        width: 320px;
+        height: 320px;
+    }
+
+    .history__content {
+        flex: 1;
+    }
+
+    .contact {
+        padding: 90px 40px;
+    }
+
+    .contact__container {
+        gap: 70px;
+    }
+
+    .contact__row {
+        flex-direction: row;
+    }
+
+    .location__title {
+        font-size: 56px;
+    }
+
+    .location__map iframe {
+        height: 380px;
+    }
+
+    .footer__container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .footer__bottom {
+        flex-direction: row;
+        justify-content: center;
+        gap: 40px;
+    }
+}
 
 /* DESKTOP */
 
@@ -349,5 +628,52 @@ ul {
 
     .pastries__card-text {
         font-size: 15px;
+    }
+
+    .history {
+        padding: 120px 80px;
+    }
+
+    .history__container {
+        gap: 80px;
+    }
+
+    .history__title {
+        font-size: 54px;
+    }
+
+    .contact {
+        padding: 120px 80px;
+    }
+
+    .contact__container {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 80px;
+    }
+
+    .contact__infos,
+    .contact__form {
+        flex: 1;
+    }
+
+    .contact__title {
+        font-size: 56px;
+    }
+
+    .location__content {
+        padding: 80px 20px;
+    }
+
+    .location__title {
+        font-size: 64px;
+    }
+
+    .location__map iframe {
+        height: 420px;
+    }
+
+    .footer__container {
+        padding: 60px 80px;
     }
 }
