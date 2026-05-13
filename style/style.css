@@ -4,6 +4,16 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
 img {
     display: block;
     width: 100%;
@@ -18,13 +28,17 @@ ul {
     list-style: none;
 }
 
-body {
-    font-family: "Poppins", sans-serif;
-    background-color: #ffffff;
-    color: #000000;
+
+/* CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
-/* HEADER */
+
+/* HEADER - MOBILE FIRST */
 
 .header {
     display: flex;
@@ -32,22 +46,16 @@ body {
     align-items: center;
     gap: 20px;
     padding: 20px 16px;
+    border-bottom: 1px solid #efefef;
+    background-color: #ffffff;
 }
 
-/* Logo */
-
 .header__logo {
-    width: 85px;
+    width: 80px;
 }
 
 .header__logo-image {
     object-fit: contain;
-}
-
-/* Navigation */
-
-.header__nav {
-    width: 100%;
 }
 
 .header__menu {
@@ -66,10 +74,11 @@ body {
 }
 
 .header__link:hover {
-    color: #AB864C;
+    color: #B89253;
 }
 
-/* HERO */
+
+/* HERO - MOBILE FIRST */
 
 .hero__image-wrapper {
     position: relative;
@@ -77,32 +86,30 @@ body {
 }
 
 .hero__image {
-    height: 260px;
+    height: 280px;
     object-fit: cover;
 }
-
-/* Bloc texte Hero */
 
 .hero__content {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 80%;
-    padding: 18px;
+    width: 85%;
+    padding: 20px;
     background-color: rgba(255, 255, 255, 0.88);
-    border-radius: 20px;
     text-align: center;
 }
 
 .hero__title {
     font-family: "Kaisei Decol", serif;
-    font-size: 32px;
+    font-size: 34px;
     font-weight: 500;
-    line-height: 1.2;
+    line-height: 1.1;
 }
 
-/* SAVOIR-FAIRE */
+
+/* SAVOIR-FAIRE - MOBILE FIRST */
 
 .expertise {
     padding: 60px 20px;
@@ -114,32 +121,25 @@ body {
     text-align: center;
 }
 
-/* Citation */
-
 .expertise__quote {
+    margin-bottom: 14px;
     font-family: "Kaisei Decol", serif;
-    font-size: 26px;
+    font-size: 28px;
     font-weight: 400;
     line-height: 1.5;
-    margin-bottom: 14px;
 }
-
-/* Auteur citation */
 
 .expertise__author {
+    margin-bottom: 50px;
     font-size: 14px;
     font-weight: 500;
-    margin-bottom: 30px;
 }
 
-/* Texte qualité savoir-faire */
-
 .expertise__intro {
-    max-width: 700px;
+    max-width: 760px;
     margin: 0 auto;
-    padding: 30px;
-    border: 1px solid #000000;
-    border-radius: 10px;
+    padding: 25px;
+    border: 1px solid #9d9d9d;
 }
 
 .expertise__text {
@@ -147,265 +147,207 @@ body {
     line-height: 1.9;
 }
 
-/* PÂTISSERIES SIGNATURES */
+
+/* PÂTISSERIES - MOBILE FIRST */
 
 .pastries {
-    padding: 60px 20px;
-    background-color: #AB864C;
+    padding: 70px 20px;
+    background-color: #B89253;
     color: #ffffff;
 }
 
-/* Titre */
-
 .pastries__title {
+    margin-bottom: 50px;
     font-family: "Kaisei Decol", serif;
-    font-size: 30px;
+    font-size: 36px;
     font-weight: 400;
     text-align: center;
-    margin-bottom: 40px;
 }
-
-/* CARDS */
 
 .pastries__cards {
     display: flex;
     flex-direction: column;
-    gap: 40px;
+    gap: 50px;
     max-width: 1200px;
     margin: 0 auto;
 }
 
-/* Card */
-
-.pastry-card {
+.pastries__card {
     text-align: center;
 }
 
-/* Image */
-
-.pastry-card__image {
-    width: 90%;
-    margin: 0 auto 20px;
-    border-radius: 20px;
+.pastries__card-image {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 30px;
     object-fit: cover;
 }
 
-/* Contenu */
-
-.pastry-card__title {
+.pastries__card-title {
+    margin-bottom: 22px;
     font-family: "Kaisei Decol", serif;
-    font-size: 24px;
+    font-size: 26px;
     font-weight: 400;
-    margin-bottom: 16px;
 }
 
-.pastry-card__text {
+.pastries__card-text {
+    max-width: 320px;
+    margin: 0 auto;
     font-size: 14px;
     line-height: 1.8;
 }
 
-/* Bouton */
-
 .pastries__button-wrapper {
     display: flex;
     justify-content: center;
-    margin-top: 50px;
+    margin-top: 70px;
 }
 
 .pastries__button {
     display: inline-flex;
     justify-content: center;
     align-items: center;
-    padding: 14px 26px;
+    width: 100%;
+    padding: 14px;
     border: 1px solid #ffffff;
-    border-radius: 10px;
     font-size: 12px;
     font-weight: 500;
-    text-transform: uppercase;
-    letter-spacing: 1px;
     text-align: center;
     transition: 0.3s ease;
 }
 
 .pastries__button:hover {
     background-color: #ffffff;
-    color: #483b26;
-    border-color: #483b26;
+    color: #B89253;
 }
+
 
 /* TABLETTE */
 
 @media screen and (min-width: 768px) {
 
-    /* Header */
-
     .header {
         flex-direction: row;
         justify-content: space-between;
-        padding: 20px 40px;
+        gap: 0;
+        padding: 18px 30px;
     }
 
     .header__logo {
-        width: 100px;
-    }
-
-    .header__nav {
-        width: auto;
+        width: 95px;
     }
 
     .header__menu {
         flex-direction: row;
-        gap: 30px;
+        gap: 34px;
     }
-
-    .header__link {
-        font-size: 12px;
-    }
-
-    /* Hero */
 
     .hero__image {
         height: 420px;
     }
 
     .hero__content {
-        width: 500px;
-        padding: 32px 40px;
+        width: 520px;
+        padding: 30px 40px;
     }
 
     .hero__title {
         font-size: 48px;
     }
 
-    /* Savoir-faire */
-
     .expertise {
-        padding: 80px 40px;
+        padding: 100px 20px;
     }
 
     .expertise__quote {
-        font-size: 36px;
+        font-size: 34px;
+    }
+
+    .expertise__intro {
+        padding: 35px 50px;
     }
 
     .expertise__text {
         font-size: 15px;
     }
 
-    /* Pâtisseries */
-
     .pastries {
         padding: 80px 40px;
     }
 
     .pastries__title {
-        font-size: 42px;
         margin-bottom: 60px;
+        font-size: 42px;
     }
 
     .pastries__cards {
         gap: 60px;
     }
 
-    .pastry-card__title {
-        font-size: 30px;
-    }
-
-    .pastry-card__text {
-        font-size: 15px;
+    .pastries__card-title {
+        font-size: 28px;
     }
 
     .pastries__button {
-        padding: 16px 34px;
-        font-size: 13px;
+        width: auto;
+        padding: 12px 28px;
     }
 }
 
+
 /* DESKTOP */
 
-@media screen and (min-width: 1200px) {
-
-    /* Header */
+@media screen and (min-width: 993px) {
 
     .header {
-        padding: 18px 80px;
+        padding: 18px 60px;
     }
-
-    .header__logo {
-        width: 110px;
-    }
-
-    .header__menu {
-        gap: 45px;
-    }
-
-    .header__link {
-        font-size: 11px;
-    }
-
-    /* Hero */
 
     .hero__image {
         height: 520px;
     }
 
     .hero__content {
-        width: 600px;
-        padding: 40px 60px;
+        width: 650px;
+        padding: 42px 60px;
     }
 
     .hero__title {
-        font-size: 60px;
-    }
-
-    /* Savoir-faire */
-
-    .expertise {
-        padding: 100px 80px;
+        font-size: 64px;
     }
 
     .expertise__quote {
-        max-width: 950px;
-        margin: 0 auto 14px;
-        font-size: 46px;
+        font-size: 42px;
     }
-
-    .expertise__author {
-        margin-bottom: 40px;
-    }
-
-    .expertise__text {
-        font-size: 16px;
-    }
-
-    /* Pâtisseries */
 
     .pastries {
         padding: 100px 80px;
     }
 
     .pastries__title {
-        font-size: 52px;
         margin-bottom: 80px;
+        font-size: 56px;
     }
 
     .pastries__cards {
         flex-direction: row;
-        gap: 40px;
+        gap: 70px;
     }
 
-    .pastry-card {
+    .pastries__card {
         flex: 1;
     }
 
-    .pastry-card__title {
+    .pastries__card-image {
+        width: 260px;
+        height: 260px;
+    }
+
+    .pastries__card-title {
         font-size: 32px;
     }
 
-    .pastry-card__text {
+    .pastries__card-text {
         font-size: 15px;
-    }
-
-    .pastries__button-wrapper {
-        margin-top: 70px;
     }
 }
